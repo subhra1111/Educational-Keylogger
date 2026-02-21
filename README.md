@@ -76,7 +76,7 @@ No data is stored locally. All logs are transmitted live.
 
 🛠 Installation
 1️⃣ Clone Repository
-  git clone https://github.com/YOUR_USERNAME/Educational-Keylogger.git
+  git clone https://github.com/subhra1111/Educational-Keylogger.git
   cd Educational-Keylogger
 2️⃣ Install Dependencies
   pip install -r requirements.txt
